@@ -3,7 +3,8 @@
 **Scale-Invariant Global-Local Direct Search for Engineering Design Optimization**
 
 [![License: LGPL v3](https://img.shields.io/badge/License-LGPL_v3-blue.svg)](https://www.gnu.org/licenses/lgpl-3.0)
-[![DOI](https://img.shields.io/badge/DOI-10.1093%2Fjcde%2Fqwag049-blue.svg)](https://doi.org/10.1093/jcde/qwag049)
+[![Article](https://img.shields.io/badge/Article-10.1093%2Fjcde%2Fqwag049-blue.svg)](https://doi.org/10.1093/jcde/qwag049)
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25864374.svg)](https://doi.org/10.5281/zenodo.25864374)
 
 GLODS-SI is a derivative-free direct-search method for bound-constrained
 global optimization problems whose decision variables span widely
@@ -210,6 +211,19 @@ If you use GLODS-SI in academic work, please cite the accompanying paper:
   year    = {2026},
   doi     = {10.1093/jcde/qwag049},
   note    = {Article qwag049, Open Access}
+}
+```
+
+To cite the software itself (the DOI covers all versions; version 1.0.0
+is [10.5281/zenodo.25864375](https://doi.org/10.5281/zenodo.25864375)):
+
+```bibtex
+@software{Madeira2026GLODSSIcode,
+  author    = {Madeira, J. F. A.},
+  title     = {{GLODS-SI}: reference {MATLAB} implementation},
+  year      = {2027},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25864374}
 }
 ```
 
