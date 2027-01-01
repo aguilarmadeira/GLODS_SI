@@ -1,5 +1,7 @@
 cff-version: 1.2.0
-title: GLODS-SI
+title: 'GLODS-SI: reference MATLAB implementation'
+version: 1.0.0
+date-released: '2027-01-01'
 message: >-
   If you use this software in academic work, please cite both the
   software (this entry) and the accompanying paper (preferred-citation).
@@ -19,7 +21,10 @@ abstract: >-
   across decision variables. It performs all geometric operations in
   normalized coordinates [0,1]^n while objective evaluations remain in
   the original variable space, yielding a method whose behaviour is
-  invariant to the choice of variable units.
+  invariant to the choice of variable units. This is the reference MATLAB
+  implementation accompanying the article in the Journal of Computational
+  Design and Engineering (2026, doi:10.1093/jcde/qwag049), with the
+  numerical results behind its Table 3 and Figures 3-6.
 keywords:
   - derivative-free optimization
   - direct search

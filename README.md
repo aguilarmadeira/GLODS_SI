@@ -48,7 +48,9 @@ GLODS_SI/
 
 ## Installation
 
-Requirements: MATLAB R2018b or later (no toolboxes required).
+Requirements: MATLAB R2018b or later and the Statistics and Machine
+Learning Toolbox. The default parameters use `sobolset`; the Halton and
+Latin hypercube options use `haltonset` and `lhsdesign`.
 
 1. Clone or download this repository.
 2. Add the repository folder to your MATLAB path:
@@ -110,9 +112,10 @@ Outputs:
 | `radius`   | Final comparison radii                                     |
 | `fevals`   | Total number of function evaluations performed             |
 
-For benchmarking against the test suite used in the paper, see the
-companion repository
-[DFO_Benchmark_Suite](https://github.com/aguilarmadeira/DFO_Benchmark_Suite),
+For benchmarking against the test suite used in the paper, see version
+1.0.0 of the companion repository
+[DFO_Benchmark_Suite](https://github.com/aguilarmadeira/DFO_Benchmark_Suite/tree/v1.0.0)
+(DOI: [10.5281/zenodo.20782893](https://doi.org/10.5281/zenodo.20782893)),
 which provides 504 self-contained wrappers (63 instances × 8 scaling
 strategies) ready to be passed as the first argument to `glods_si`.
 
@@ -127,12 +130,12 @@ in the experimental section of the paper (Section 4):
 |---------------------|-----------|-----------------------------------------|
 | `alfa_ini`          | 0.1       | Initial step size in normalized space   |
 | `radius_ini`        | 0.2       | Initial comparison radius (= 2·`alfa_ini`)|
-| `tol_stop`          | 1e-5      | Stopping tolerance                      |
+| `tol_stop`          | 1e-8      | Stopping tolerance (step size)          |
 | `max_fevals`        | 20000     | Maximum number of function evaluations  |
 | `nPini`             | 30        | Number of initial sample points         |
 | `list`              | 6         | Initialization: Sobol sequences         |
 | `suf_decrease`      | 0         | Integer-lattice sufficient decrease     |
-| `cache`             | 1         | Cache previously evaluated points       |
+| `cache`             | 0         | No cache of previously evaluated points |
 
 Two changes relative to the original GLODS defaults are worth noting:
 
